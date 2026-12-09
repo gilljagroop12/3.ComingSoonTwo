@@ -157,8 +157,20 @@
       text-transform: uppercase;
     }
 
-    .topline { justify-content: flex-end; }
+.topline {
+  justify-content: space-between;
+}
 
+.brand-logo {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.brand-logo:hover {
+  transform: scale(1.08);
+}
     .controls {
       display: flex;
       align-items: center;
@@ -359,8 +371,14 @@
         padding-inline: 20px;
       }
 
-      .topline { justify-content: flex-end; }
+.topline {
+  justify-content: space-between;
+}
 
+.brand-logo {
+  width: 38px;
+  height: 38px;
+}
       .hero {
         padding-top: clamp(66px, 11vh, 100px);
       }
@@ -407,6 +425,9 @@
     <div class="scan" aria-hidden="true"></div>
 
     <div class="topline">
+      <a href="/" class="brand">
+  <img src="/icons/icon-180.png" alt="Logo" class="brand-logo">
+</a>
       <div class="controls">
         <button class="motion-toggle" id="themeToggle" type="button">
           <span class="theme-mark" aria-hidden="true"></span>
